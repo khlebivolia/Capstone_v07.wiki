@@ -4,6 +4,8 @@
 
 # Proyecto: Idea de Javier
 ## Integrantes:
-- Nicolas Mallea
+- Nicolás Mallea
 - Javier Godoy
 - Francisco Vega
+
+# Plataforma que genera planificaciones de unidades
